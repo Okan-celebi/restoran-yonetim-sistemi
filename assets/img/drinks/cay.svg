@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bgCay" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#ffedd5"/>
+    </linearGradient>
+    <linearGradient id="teaLiquid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#dc2626"/>
+      <stop offset="55%" stop-color="#991b1b"/>
+      <stop offset="100%" stop-color="#450a0a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bgCay)"/>
+  <circle cx="200" cy="155" r="105" fill="#fed7aa" opacity="0.45"/>
+  <!-- Tabak -->
+  <ellipse cx="200" cy="232" rx="78" ry="16" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+  <ellipse cx="200" cy="229" rx="52" ry="9" fill="#cbd5e1"/>
+  <!-- İnce Belli Bardak -->
+  <path d="M164 102 C164 128 175 148 170 176 C166 198 164 218 176 226 L224 226 C236 218 234 198 230 176 C225 148 236 128 236 102 Z" fill="#ffffff" fill-opacity="0.72" stroke="#cbd5e1" stroke-width="3"/>
+  <path d="M170 124 C172 142 178 156 173 178 C170 196 168 214 178 221 L222 221 C232 214 230 196 227 178 C222 156 228 142 230 124 Z" fill="url(#teaLiquid)"/>
+  <ellipse cx="200" cy="124" rx="30" ry="6" fill="#ef4444" opacity="0.85"/>
+  <ellipse cx="200" cy="102" rx="36" ry="7" fill="none" stroke="#94a3b8" stroke-width="2.5"/>
+  <!-- Çay Kaşığı -->
+  <path d="M214 114 L244 74" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+  <!-- Buhar -->
+  <path d="M184 86 Q178 70 186 58" fill="none" stroke="#ea580c" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <path d="M202 82 Q196 64 204 50" fill="none" stroke="#ea580c" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <path d="M218 88 Q212 72 220 60" fill="none" stroke="#ea580c" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <text x="200" y="274" text-anchor="middle" fill="#7c2d12" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Türk Çayı</text>
+</svg>

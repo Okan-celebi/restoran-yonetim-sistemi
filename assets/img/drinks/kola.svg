@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bgKola" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fee2e2"/>
+      <stop offset="100%" stop-color="#fecaca"/>
+    </linearGradient>
+    <linearGradient id="colaLiquid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7f1d1d"/>
+      <stop offset="50%" stop-color="#450a0a"/>
+      <stop offset="100%" stop-color="#1c0404"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bgKola)"/>
+  <circle cx="200" cy="148" r="102" fill="#ef4444" opacity="0.16"/>
+  <!-- Pipet -->
+  <path d="M220 110 L246 46 L266 46" fill="none" stroke="#dc2626" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Limon Dilimi -->
+  <circle cx="242" cy="96" r="22" fill="#facc15" stroke="#eab308" stroke-width="3"/>
+  <circle cx="242" cy="96" r="16" fill="#fef08a"/>
+  <!-- Bardak -->
+  <path d="M152 88 L248 88 L234 228 C233 234 226 238 200 238 C174 238 167 234 166 228 Z" fill="#ffffff" fill-opacity="0.75" stroke="#94a3b8" stroke-width="3"/>
+  <path d="M158 112 L242 112 L231 224 C229 228 220 232 200 232 C180 232 171 228 169 224 Z" fill="url(#colaLiquid)"/>
+  <!-- Buz Küpleri -->
+  <rect x="174" y="120" width="22" height="22" rx="4" fill="#e0f2fe" fill-opacity="0.65" transform="rotate(-12 185 131)"/>
+  <rect x="204" y="126" width="22" height="22" rx="4" fill="#e0f2fe" fill-opacity="0.6" transform="rotate(14 215 137)"/>
+  <!-- Kabarcıklar -->
+  <circle cx="182" cy="182" r="3.5" fill="#fca5a5" opacity="0.7"/>
+  <circle cx="212" cy="168" r="3" fill="#fca5a5" opacity="0.7"/>
+  <circle cx="196" cy="204" r="4" fill="#fca5a5" opacity="0.6"/>
+  <text x="200" y="274" text-anchor="middle" fill="#7f1d1d" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Soğuk Kola</text>
+</svg>

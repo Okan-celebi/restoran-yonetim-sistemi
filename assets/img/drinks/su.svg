@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bgSu" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+    <linearGradient id="waterFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bgSu)"/>
+  <circle cx="200" cy="148" r="102" fill="#0ea5e9" opacity="0.16"/>
+  <!-- Su Şişesi -->
+  <rect x="148" y="54" width="26" height="14" rx="3" fill="#0284c7"/>
+  <path d="M148 68 L174 68 L184 96 L184 226 C184 233 178 238 171 238 L151 238 C144 238 138 233 138 226 L138 96 Z" fill="#ffffff" fill-opacity="0.82" stroke="#0ea5e9" stroke-width="2.5"/>
+  <rect x="141" y="130" width="40" height="96" rx="4" fill="url(#waterFill)" opacity="0.72"/>
+  <rect x="139" y="146" width="44" height="30" fill="#0369a1" opacity="0.85"/>
+  <text x="161" y="166" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">SU</text>
+  <!-- Su Bardağı -->
+  <path d="M206 138 L266 138 L258 232 C257 236 252 238 236 238 C220 238 215 236 214 232 Z" fill="#ffffff" fill-opacity="0.8" stroke="#0284c7" stroke-width="2.5"/>
+  <path d="M210 162 L262 162 L255 228 C254 231 248 233 236 233 C224 233 218 231 217 228 Z" fill="url(#waterFill)" opacity="0.78"/>
+  <circle cx="228" cy="190" r="3" fill="#ffffff" opacity="0.8"/>
+  <circle cx="244" cy="204" r="2.5" fill="#ffffff" opacity="0.8"/>
+  <text x="200" y="274" text-anchor="middle" fill="#0c4a6e" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Doğal Kaynak Suyu</text>
+</svg>
